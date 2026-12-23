@@ -19,7 +19,7 @@ st.set_page_config(
 
 df = pd.read_csv("fake_news_dataset.csv")
 
-model = joblib.load("model/fake_news_model.pkl")
+model = joblib.load("fake_news_model.pkl")
 
 # =========================================================
 # CUSTOM CSS
