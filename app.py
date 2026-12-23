@@ -17,7 +17,7 @@ st.set_page_config(
 # LOAD DATASET AND MODEL
 # =========================================================
 
-df = pd.read_csv("dataset/news_dataset.csv")
+df = pd.read_csv("fake_news_dataset.csv")
 
 model = joblib.load("model/fake_news_model.pkl")
 
