@@ -8,7 +8,7 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 
 # Load dataset
-df = pd.read_csv("dataset/news_dataset.csv")
+df = pd.read_csv("fake_news_dataset.csv")
 
 # Combine title and article text
 X = df["title"].fillna("") + " " + df["text"].fillna("")
